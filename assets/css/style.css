@@ -380,6 +380,7 @@ p:last-child {
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   box-shadow: 0 16px 40px rgba(60, 57, 57, 0.12);
+  min-width: 0;
 }
 
 .eyebrow {
@@ -1680,5 +1681,16 @@ p:last-child {
   body {
     background: #fff;
     color: #000;
+  }
+}
+
+@media (max-width: 380px) {
+  .eyebrow {
+    max-width: 100%;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    padding-right: 12px;
+    border-radius: 18px;
+    text-wrap: balance;
   }
 }
