@@ -74,6 +74,42 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/</loc>
+    <lastmod>2026-12-26</lastmod></lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marcolombardodev.github.io/en/projects/pirate-fleetborn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://marcolombardodev.github.io/en/projects/pirate-fleetborn/</loc>
+    <lastmod>2026-12-26</lastmod></lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marcolombardodev.github.io/en/projects/pirate-fleetborn/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/privacy/</loc>
+    <lastmod>2026-12-26</lastmod></lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marcolombardodev.github.io/en/projects/pirate-fleetborn/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/privacy/"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://marcolombardodev.github.io/en/projects/pirate-fleetborn/privacy/</loc>
+    <lastmod>2026-12-26</lastmod></lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marcolombardodev.github.io/en/projects/pirate-fleetborn/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://marcolombardodev.github.io/it/progetti/pirate-fleetborn/privacy/"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://marcolombardodev.github.io/it/progetti/space-titans/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://marcolombardodev.github.io/it/progetti/space-titans/"/>
