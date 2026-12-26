@@ -968,6 +968,10 @@ p:last-child {
   height: 22px;
 }
 
+.link-card-top > div {
+  min-width: 0;
+}
+
 .link-card h3 {
   font-size: 1.1rem;
   margin: 0;
@@ -977,6 +981,7 @@ p:last-child {
   font-size: 13px;
   color: var(--dim);
   font-weight: 600;
+  overflow-wrap: anywhere;
 }
 
 .link-card p {
